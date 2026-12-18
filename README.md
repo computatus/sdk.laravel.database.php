@@ -12,6 +12,8 @@
 
 **Computatus Laravel Database** is the database package of the Computatus SDK for Laravel applications. Its goal is to gather, in one place, the database conventions, utilities and extensions shared by Computatus projects, built on top of Laravel's database layer (Eloquent, the query builder and schema migrations), so each project does not have to reimplement them.
 
+This project is based on the [Laravel Framework](https://laravel.com/) ([laravel/framework](https://github.com/laravel/framework)), more specifically on its database component (`illuminate/database`), and builds on its concepts and usage.
+
 > ⚠️ **Early stage project.** The API, structure and requirements described below may still change.
 
 ## Learning
@@ -39,6 +41,11 @@ Version | Illuminate | Status                        | PHP Version
 
 Contributions from the team are welcome. Create a branch from `master`, make your changes and open a merge/pull request for review.
 
+## Credits
+
+- Computatus Team
+- Based on the [Laravel Framework](https://github.com/laravel/framework), by [Taylor Otwell](https://github.com/taylorotwell) and [its contributors](https://github.com/laravel/framework/graphs/contributors)
+
 ## Code of Conduct
 
 Be respectful and constructive in issues, reviews and discussions. Laravel's [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct) is a good reference for what is expected.
@@ -49,4 +56,4 @@ If you discover a security vulnerability, please do not open a public issue. Rep
 
 ## License
 
-**Computatus Laravel Database** is open source software licensed under the [MIT license](LICENSE.md).
+**Computatus Laravel Database** is open source software licensed under the [MIT LICENSE](LICENSE.md), the same license as the Laravel Framework.
